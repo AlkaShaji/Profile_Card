@@ -25,6 +25,9 @@ const Profilecard = ({ id, name, title, company, followers, photo, onEdit, onCli
 
 
       <h1>Profile Card Updated</h1>
+      <h1>Pull Request Test</h1>
+
+
       
       {/* Dark Overlay */}
       <div className="absolute inset-0 bg-black/40 group-hover:bg-black/50 transition"></div>
