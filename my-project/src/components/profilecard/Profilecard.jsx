@@ -23,6 +23,9 @@ const Profilecard = ({ id, name, title, company, followers, photo, onEdit, onCli
       {/* Background Image */}
       <img src={photo} alt="profile" className="w-full h-full object-cover" />
 
+
+      <h1>Profile Card Updated</h1>
+      
       {/* Dark Overlay */}
       <div className="absolute inset-0 bg-black/40 group-hover:bg-black/50 transition"></div>
 
